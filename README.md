@@ -360,15 +360,16 @@ global-equity-markets-currency-risk/
 |-- LICENSE
 |-- .gitignore
 |-- notebooks/
-|   |-- 01_Global_Equity_FX_Analysis.ipynb
-|   +-- 02_Global_Equity_FX_Visualisation.ipynb
-|-- data/
-|   +-- (project data / data documentation)
-+-- figures/
-    +-- (research dashboards / visualisations)
+|   |-- 01_Data_Collection_&_Processing.ipynb
+|   +-- 02_Return_Attribution_&_Statistical_Analysis.ipynb
+|-- data/                      derived results (returns, attribution, diagnostics); raw prices are not included
++-- figures/                   report pages from notebook 02
+    |-- 01_executive_summary.png
+    |-- 02_global_performance_rankings.png
+    |-- 03_currency_attribution.png
+    |-- 04_regional_market_structure.png
+    +-- 05_statistical_diagnostics.png
 ```
-
-The structure will be aligned with the actual repository contents as the notebooks are uploaded.
 
 **Tools:** Python and Jupyter Notebook for data processing, quantitative analysis and visualisation.
 

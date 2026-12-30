@@ -1,0 +1,30 @@
+Country,Region,Market Type,Index,IndexTicker,Currency,FXTicker,InvertFX
+USA,North America,Developed,S&P 500,^GSPC,USD,,False
+Canada,North America,Developed,S&P/TSX Composite,^GSPTSE,CAD,CAD=X,True
+Mexico,North America,Emerging,IPC Mexico,^MXX,MXN,MXN=X,True
+Brazil,South America,Emerging,Bovespa,^BVSP,BRL,BRL=X,True
+UK,Europe,Developed,FTSE 100,^FTSE,GBP,GBPUSD=X,False
+Germany,Europe,Developed,DAX,^GDAXI,EUR,EURUSD=X,False
+France,Europe,Developed,CAC 40,^FCHI,EUR,EURUSD=X,False
+Spain,Europe,Developed,IBEX 35,^IBEX,EUR,EURUSD=X,False
+Italy,Europe,Developed,FTSE MIB,FTSEMIB.MI,EUR,EURUSD=X,False
+Switzerland,Europe,Developed,SMI,^SSMI,CHF,CHF=X,True
+Netherlands,Europe,Developed,AEX,^AEX,EUR,EURUSD=X,False
+Sweden,Europe,Developed,OMX Stockholm 30,^OMX,SEK,SEK=X,True
+Norway,Europe,Developed,OBX,OBX.OL,NOK,NOK=X,True
+Finland,Europe,Developed,OMX Helsinki 25,^OMXH25,EUR,EURUSD=X,False
+Israel,Middle East,Developed,TA-125,^TA125.TA,ILS,ILS=X,True
+UAE,Middle East,Emerging,DFM General,DFMGI.AE,AED,AED=X,True
+Turkey,Europe,Emerging,BIST 100,XU100.IS,TRY,TRY=X,True
+India,Asia,Emerging,Nifty 50,^NSEI,INR,INR=X,True
+China,Asia,Emerging,CSI 300,000300.SS,CNY,CNY=X,True
+Hong Kong,Asia,Developed,Hang Seng,^HSI,HKD,HKD=X,True
+Japan,Asia,Developed,Nikkei 225,^N225,JPY,JPY=X,True
+South Korea,Asia,Developed,KOSPI,^KS11,KRW,KRW=X,True
+Taiwan,Asia,Developed,TAIEX,^TWII,TWD,TWD=X,True
+Singapore,Asia,Developed,STI,^STI,SGD,SGD=X,True
+Indonesia,Asia,Emerging,Jakarta Composite,^JKSE,IDR,IDR=X,True
+Malaysia,Asia,Emerging,KLCI,^KLSE,MYR,MYR=X,True
+Thailand,Asia,Emerging,SET,^SET.BK,THB,THB=X,True
+Australia,Oceania,Developed,ASX 200,^AXJO,AUD,AUDUSD=X,False
+New Zealand,Oceania,Developed,NZX 50,^NZ50,NZD,NZDUSD=X,False
