@@ -163,6 +163,8 @@ That is a spread of more than **165 percentage points**.
 
 ## Global Performance Rankings
 
+![Global performance rankings](figures/02_global_performance_rankings.png)
+
 Two perspectives are compared: **domestic equity performance** and **USD investor performance**. The difference shows how FX translation reshapes the global hierarchy.
 
 ### Top 10 by Domestic Return
@@ -216,6 +218,8 @@ FX can move rankings in both directions.
 
 ## Regional Analysis
 
+![Regional and market structure](figures/04_regional_market_structure.png)
+
 | Region | Avg. USD Return | Avg. FX Contribution |
 | --- | ---: | ---: |
 | Middle East | 119.6% | +27.8 pp |
@@ -242,6 +246,8 @@ This underlines the importance of currency exposure in emerging-market allocatio
 
 ## Currency Attribution and Opportunity Matrix
 
+![Currency attribution](figures/03_currency_attribution.png)
+
 ### No-FX Reference Relationship
 
 Domestic return is plotted against USD return. The no-FX reference line is where USD return equals domestic return. The distance between a market's point and that line represents the effect of currency translation.
@@ -263,6 +269,8 @@ The matrix is an **analytical classification framework**, not an investment reco
 ---
 
 ## Statistical Diagnostics
+
+![Statistical diagnostics](figures/05_statistical_diagnostics.png)
 
 | Metric | Result |
 | --- | ---: |
@@ -359,6 +367,7 @@ global-equity-markets-currency-risk/
 |-- README.md
 |-- LICENSE
 |-- .gitignore
+|-- requirements.txt
 |-- notebooks/
 |   |-- 01_Data_Collection_&_Processing.ipynb
 |   +-- 02_Return_Attribution_&_Statistical_Analysis.ipynb
