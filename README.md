@@ -400,6 +400,16 @@ The project is a reproducible research workflow rather than a collection of stat
 
 Calculations are performed programmatically wherever possible rather than entered manually into dashboards.
 
+**Data source:** index levels and exchange rates come from Yahoo Finance through the `yfinance` package. The 29 indices, their tickers and currency pairs are listed in `data/market_universe.csv`.
+
+**How to run:**
+
+1. Install the packages: `pip install -r requirements.txt`.
+2. **To rebuild the report pages from the saved results:** create a folder called `Output`, copy the Excel files from `data/` into it, set `ROOT_DIR` in notebook 02 to the folder that contains `Output`, and run all cells.
+3. **To download fresh data:** run notebook 01. It always uses the latest three-year window, so the figures will differ from those shown here.
+
+The statistics step, labelled Notebook 02 in the code, is not included yet. Its four result files (descriptive statistics, regional analysis, currency attribution and cross-sectional diagnostics) are in `data/`.
+
 **Data considerations:** market and FX data cover July 2023 to July 2026. Because data providers impose licensing and redistribution terms, the repository distinguishes between original research code, derived analytical outputs and third-party market data. The MIT License covers original code only, not third-party datasets. Anyone reproducing the research should obtain the data from the relevant provider and comply with its terms.
 
 ---
@@ -449,11 +459,12 @@ These are outside the current scope unless implemented in the notebooks.
 - [x] MIT License
 - [x] Python .gitignore
 - [x] Project README
-- [ ] Upload research notebooks
-- [ ] Final notebook documentation alignment
-- [ ] Dependency documentation
-- [ ] Data-source documentation
-- [ ] Final reproducibility instructions
+- [x] Upload data pipeline and report notebooks
+- [ ] Upload statistics notebook (Notebook 02)
+- [x] Final notebook documentation alignment
+- [x] Dependency documentation
+- [x] Data-source documentation
+- [x] Final reproducibility instructions
 
 ---
 
