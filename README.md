@@ -370,9 +370,10 @@ global-equity-markets-currency-risk/
 |-- requirements.txt
 |-- notebooks/
 |   |-- 01_Data_Collection_&_Processing.ipynb
-|   +-- 02_Return_Attribution_&_Statistical_Analysis.ipynb
+|   |-- 02_Statistical_Analysis.ipynb
+|   +-- 03_Return_Attribution_&_Statistical_Analysis.ipynb
 |-- data/                      derived results (returns, attribution, diagnostics); raw prices are not included
-+-- figures/                   report pages from notebook 02
++-- figures/                   report pages from notebook 03
     |-- 01_executive_summary.png
     |-- 02_global_performance_rankings.png
     |-- 03_currency_attribution.png
@@ -405,10 +406,10 @@ Calculations are performed programmatically wherever possible rather than entere
 **How to run:**
 
 1. Install the packages: `pip install -r requirements.txt`.
-2. **To rebuild the report pages from the saved results:** create a folder called `Output`, copy the Excel files from `data/` into it, set `ROOT_DIR` in notebook 02 to the folder that contains `Output`, and run all cells.
+2. **To rebuild the statistics and report pages from the saved returns:** create a folder called `Output` inside `notebooks/`, copy `data/master_returns.xlsx` into it, then run notebook 02 followed by notebook 03.
 3. **To download fresh data:** run notebook 01. It always uses the latest three-year window, so the figures will differ from those shown here.
 
-The statistics step, labelled Notebook 02 in the code, is not included yet. Its four result files (descriptive statistics, regional analysis, currency attribution and cross-sectional diagnostics) are in `data/`.
+Notebook 02 was rebuilt in December 2026 because the original was lost. It reproduces the four saved result files in `data/` (descriptive statistics, regional analysis, currency attribution and cross-sectional diagnostics) exactly.
 
 **Data considerations:** market and FX data cover July 2023 to July 2026. Because data providers impose licensing and redistribution terms, the repository distinguishes between original research code, derived analytical outputs and third-party market data. The MIT License covers original code only, not third-party datasets. Anyone reproducing the research should obtain the data from the relevant provider and comply with its terms.
 
@@ -460,7 +461,7 @@ These are outside the current scope unless implemented in the notebooks.
 - [x] Python .gitignore
 - [x] Project README
 - [x] Upload data pipeline and report notebooks
-- [ ] Upload statistics notebook (Notebook 02)
+- [x] Upload statistics notebook (Notebook 02)
 - [x] Final notebook documentation alignment
 - [x] Dependency documentation
 - [x] Data-source documentation
